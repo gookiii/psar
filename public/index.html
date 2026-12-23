@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Psar marketplace</title>
+<meta name="description" content="Fashion, electronics, home, beauty, accessories, hobbies and everyday essentials, sorted into collections that are easy to browse.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0d0a35">
+<meta property="og:title" content="Psar marketplace"><meta property="og:description" content="Fashion, electronics, home, beauty, accessories, hobbies and everyday essentials, sorted into collections that are easy to browse."><meta property="og:type" content="website"><meta property="og:image" content="share.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/red-hat-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/styles.css">
+</head><body>
+
+<header id="hd"><div class="w bar">
+<a class="logo" href="#home" aria-label="Psar home"><svg viewBox="0 0 32 32"><path d="M4 4h24l3 9H1z" fill="#ff6f70"/><path d="M12 4h8l1 9H11z" fill="#fff"/><path d="M1 13h10a5 5 0 0 1-10 0zM21 13h10a5 5 0 0 1-10 0z" fill="#ff6f70"/><path d="M11 13h10a5 5 0 0 1-10 0z" fill="#fff"/><path d="M4.500 20.500v6.500a2.500 2.500 0 0 0 2.500 2.500h18a2.500 2.500 0 0 0 2.500-2.500v-6.500" fill="none" stroke="#62c8ff" stroke-width="3" stroke-linecap="round"/></svg><span>Psar</span><span class="km" lang="km">ផ្សារ</span></a>
+<form class="find" id="sf" role="search"><svg class="i"><use href="#i-s"/></svg><input id="q" type="search" autocomplete="off" placeholder="Search products and collections" aria-label="Search products and collections"><div id="sug" hidden></div></form>
+<div class="ic"><button class="pts hm" data-go="rewards" aria-label="Rewards points"><svg class="i"><use href="#i-g"/></svg><span id="hp"></span></button><button class="hm" data-hash="saved" aria-label="Saved items"><svg class="i"><use href="#i-h"/></svg><span class="n" data-n="saved" hidden></span></button><button data-act="bag" aria-label="Open bag"><svg class="i"><use href="#i-b"/></svg><span class="n" data-n="bag" hidden></span></button></div></div>
+<nav class="d" aria-label="Departments"><div class="w" id="nav"></div></nav><div id="mega" hidden></div></header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-s" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m16.500 16.500 4.500 4.500"/></symbol><symbol id="i-h" viewBox="0 0 24 24"><path d="M12 20.500S3.500 15.500 3.500 9.300A4.700 4.700 0 0 1 12 6.600a4.700 4.700 0 0 1 8.500 2.700c0 6.200-8.500 11.200-8.500 11.200z"/></symbol><symbol id="i-b" viewBox="0 0 24 24"><path d="M5 8h14l1 13H4zM8.500 10.500V7a3.500 3.500 0 0 1 7 0v3.500"/></symbol><symbol id="i-g" viewBox="0 0 24 24"><path d="m12 3 2.700 5.700 6.300.8-4.600 4.300 1.200 6.200-5.600-3.100L6.400 20l1.200-6.200L3 9.500l6.300-.8z"/></symbol><symbol id="i-m" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></symbol><symbol id="i-o" viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/></symbol><symbol id="i-l" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol><symbol id="i-r" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol><symbol id="i-t" viewBox="0 0 24 24"><path d="M3 6h11v10H3zM14 10h4l3 3v3h-7M7 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM17 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></symbol><symbol id="i-u" viewBox="0 0 24 24"><path d="M4 9h11a5 5 0 0 1 0 10H8M8 5 4 9l4 4"/></symbol></svg>
+
+<main id="home">
+<section class="hero"><div class="stage dk"><img src="images/hero.webp" alt="An armchair, lamp and teddy bear on a glowing round stage with headphones, a camera, trainers and a tote floating around them"><div id="hsd"></div></div>
+<div class="w t"><h1>Your world of shopping starts here.</h1><p>Seven departments, one tidy place. Tell us what you need and we’ll bring it down to three.</p><div class="row"><button class="btn" data-go="finder">Narrow it to three</button><button class="btn q" data-hash="shop-all">See everything</button></div></div>
+<div class="stage mob"><img src="images/hero_m.webp" alt=""><div id="hsm"></div></div></section>
+<div class="w rail"><ul id="rail"></ul><div class="perk"><span><svg class="i"><use href="#i-t"/></svg>Free delivery over $50</span><span><svg class="i"><use href="#i-u"/></svg>30-day returns</span><span><svg class="i"><use href="#i-g"/></svg>A point for every dollar</span></div></div>
+
+<section id="finder" class="sec"><div class="w fg"><div><h2>Three good answers, not three hundred</h2><p>Set these and the picks update as you go.</p>
+<fieldset><legend>Who’s it for?</legend><div class="row" id="f-who"></div></fieldset><fieldset><legend>What should it help with?</legend><div class="row" id="f-mood"></div></fieldset><fieldset><legend><label for="f-max">Up to <output id="f-out"></output></label></legend><input id="f-max" type="range" min="20" max="420" step="10"></fieldset></div>
+<div><div class="three" id="picks" aria-live="polite"></div><div id="fnote"></div></div></div></section>
+
+<section class="sec" id="season"><div class="w"><div class="top"><h2>In season</h2><div class="row" role="tablist" aria-label="Seasonal campaigns" id="ctabs"></div></div><div id="camp" role="tabpanel"></div></div></section>
+
+<section class="sec" style="padding-top:0"><div class="w"><div class="top"><div><h2>Smart collections</h2><p>Four things that belong together, chosen for a moment rather than a category.</p></div></div><div class="cols" id="cols"></div></div></section>
+
+<section class="sec" id="foryou"><div class="w"><div class="top"><div><h2>Picked for you</h2><p>Based on what you follow, open and save on this device. Change it any time.</p></div><div class="pn" data-for="recs"><button aria-label="Previous"><svg class="i"><use href="#i-l"/></svg></button><button aria-label="Next"><svg class="i"><use href="#i-r"/></svg></button></div></div><div class="row" id="ints" style="margin-bottom:22px"></div><div class="scr" id="recs" tabindex="0" aria-label="Recommended products"></div></div></section>
+
+<section class="sec" id="offers"><div class="w duo"><div><div class="top" style="margin-bottom:14px"><h2>Bestsellers</h2><label class="sm">Department <select id="bdept" class="sel"></select></label></div><ol class="best" id="best"></ol></div>
+<div class="flash"><h2>Today’s flash offers</h2><p style="color:#dcd8ff">30% off three things. A new three arrives at midnight.</p><div class="clock" id="clock" role="timer" aria-label="Time left on today’s offers"></div><div id="flash" style="display:grid;gap:16px;flex:1"></div></div></div></section>
+
+<section class="sec" style="padding-top:0"><div class="w"><div class="top"><div><h2>The story behind it</h2></div></div>
+<article class="st"><img src="images/st_candle.webp" alt="Lit fig and cedar candle in violet glass with its oak lid beside it"><div><h2>The lid that outlives the candle</h2><p>Most candle lids go in the bin with the box. This one is turned from oak offcuts, snuffs the flame without smoke, and becomes a coaster when the wax runs out about 45 hours later.</p><button class="btn" data-p="candle">See the candle</button></div></article>
+<article class="st"><img src="images/st_uke.webp" alt="Close view of a mango wood ukulele body"><div><h2>A ukulele that used to be an orchard</h2><p>Mango trees slow down after a few decades of fruit. Instead of burning the old ones, the makers saw them into thin boards and let them dry for a year. No two grain patterns match.</p><button class="btn" data-p="ukulele">See the ukulele</button></div></article></div></section>
+
+<section id="rewards" class="sec"><div class="w rw"><div><h2>Psar Rewards</h2><p style="margin:10px 0 22px;color:#cbc7ff">Spend a dollar, earn a point. Five hundred points is five dollars off.</p><div class="big" id="ptn"></div><div class="tier"><i id="tbar"></i></div><div class="tn"><b>Glow, from 500</b><span id="tnext"></span></div></div><div class="pk" id="perks"></div></div></section>
+
+<section class="sec"><div class="w"><div class="top"><div><h2>What shoppers say</h2><p>Sample reviews, here to show the layout. Open any product to add your own.</p></div></div><div class="rv" id="rv"></div></div></section>
+</main>
+
+<main id="shop" hidden><div class="w shop" id="shopin"></div></main>
+
+<section class="nl"><div class="w"><div><h2>Stay in the loop</h2><p class="sm" id="nmsg">One email on Fridays: new arrivals and next week’s season.</p></div><form id="nf"><input id="em" type="email" required placeholder="you@example.com" aria-label="Email address"><button class="btn">Subscribe</button></form></div></section>
+<footer><div class="w"><div class="f"><div><a class="logo" href="#home"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 4h24l3 9H1z" fill="#ff6f70"/><path d="M12 4h8l1 9H11z" fill="#fff"/><path d="M1 13h10a5 5 0 0 1-10 0zM21 13h10a5 5 0 0 1-10 0z" fill="#ff6f70"/><path d="M11 13h10a5 5 0 0 1-10 0z" fill="#fff"/><path d="M4.500 20.500v6.500a2.500 2.500 0 0 0 2.500 2.500h18a2.500 2.500 0 0 0 2.500-2.500v-6.500" fill="none" stroke="#62c8ff" stroke-width="3" stroke-linecap="round"/></svg><span>Psar</span><span class="km" lang="km">ផ្សារ</span></a><p>Fashion, tech, home, beauty and the everyday, kept short enough to enjoy.</p></div><div><h3>Shop</h3><span id="fd"></span></div><div><h3>Collections</h3><span id="fc"></span></div><div><h3>Help</h3><button data-help="delivery">Delivery</button><button data-help="returns">Returns</button><button data-help="points">How points work</button><button data-help="data">Your data here</button></div></div><p class="fin">Concept store. Products, prices, ratings and points are samples, and nothing here can be bought.</p></div></footer>
+<div id="tabs"></div>
+
+<dialog id="pd" aria-label="Product details"></dialog><dialog id="bd" aria-label="Your bag"></dialog><dialog id="hdg" aria-label="Help"></dialog><div id="toast" role="status" hidden></div>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body></html>
